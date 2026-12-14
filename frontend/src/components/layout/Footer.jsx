@@ -149,13 +149,17 @@ export const Footer = () => {
 
       {/* ── Bottom Bar ── */}
       <div className="border-t border-white/8">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-16 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-fog/30">
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-16 py-5 flex flex-col lg:flex-row items-center justify-between gap-3 text-[11px] text-fog/30">
           <p>© {year} {BRAND_CONFIG.name} — More Than Trends. Handcrafted in India.</p>
-          <div className="flex items-center gap-5">
+          <div className="flex flex-wrap items-center justify-center gap-5">
             <Link to="/contact" className="hover:text-fog transition-colors">Privacy</Link>
             <Link to="/contact" className="hover:text-fog transition-colors">Terms</Link>
             <Link to="/about"   className="hover:text-fog transition-colors">Sustainability</Link>
           </div>
+          <p className="text-fog/50">
+            Website Developed by{' '}
+            <span className="font-semibold text-accent tracking-wide">Vastora Tech</span>
+          </p>
         </div>
       </div>
     </footer>
